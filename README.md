@@ -46,7 +46,9 @@ SpaceX-Falcon9-Landing-Prediction/
 ```
 
 ## Interactive Dashboard
+### Dashboard Preview
 
+![SpaceX Launch Records Dashboard](Dashboard/Capture.PNG)
 An interactive dashboard was developed using Plotly Dash to explore SpaceX launch records.
 
 The dashboard includes:
